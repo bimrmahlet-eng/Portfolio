@@ -1,0 +1,211 @@
+.navbar-header {
+  position: fixed;
+  top: 1.5rem;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  display: flex;
+  justify-content: center;
+  padding: 0 1rem;
+}
+
+.navbar-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 1100px;
+  height: 96px;
+  padding: 0 1.5rem;
+  border-radius: 50px;
+  /* pill shape */
+  transition: var(--transition-smooth);
+}
+
+.navbar-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+}
+
+.navbar-logo img {
+  height: 96px;
+  width: 96px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+  transition: var(--transition-smooth);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.02), rgba(255, 255, 255, 0.01));
+}
+
+.navbar-logo:hover img {
+  transform: rotate(8deg) scale(1.12);
+}
+
+/* logo text removed - site name hidden by design */
+
+.navbar-links {
+  display: flex;
+  list-style: none;
+  gap: 1.5rem;
+}
+
+.nav-link-btn {
+  background: transparent;
+  color: var(--color-text-secondary);
+  font-weight: 500;
+  font-size: 0.95rem;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  transition: var(--transition-smooth);
+}
+
+.nav-link-btn:hover {
+  color: var(--color-text-primary);
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.nav-link-btn.active {
+  color: white;
+  background: var(--gradient-accent);
+  box-shadow: 0 4px 12px rgba(99, 102, 241, 0.3);
+}
+
+/* Theme Toggle Button */
+.theme-toggle-btn {
+  background: transparent;
+  border: none;
+  color: var(--color-text-secondary);
+  font-size: 1.2rem;
+  cursor: pointer;
+  padding: 0.5rem;
+  border-radius: 50%;
+  transition: var(--transition-smooth);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+}
+
+.theme-toggle-btn:hover {
+  color: var(--color-primary);
+  background: rgba(99, 102, 241, 0.1);
+  transform: rotate(20deg) scale(1.1);
+}
+
+/* Mobile Menu Icon */
+.mobile-menu-icon {
+  display: none;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 24px;
+  height: 18px;
+  background: transparent;
+}
+
+.mobile-menu-icon span {
+  display: block;
+  width: 100%;
+  height: 2px;
+  background-color: var(--color-text-primary);
+  border-radius: 2px;
+  transition: var(--transition-smooth);
+}
+
+/* Mobile Nav Drawer overlay */
+.mobile-nav-menu {
+  position: absolute;
+  top: 85px;
+  left: 1rem;
+  right: 1rem;
+  padding: 1.5rem;
+  border-radius: var(--radius-md);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transform: translateY(-20px);
+  opacity: 0;
+  pointer-events: none;
+  transition: var(--transition-smooth);
+}
+
+.mobile-nav-menu.active {
+  transform: translateY(0);
+  opacity: 1;
+  pointer-events: all;
+}
+
+.mobile-links {
+  list-style: none;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  align-items: center;
+}
+
+.mobile-link-btn {
+  background: transparent;
+  width: 100%;
+  text-align: center;
+  padding: 0.75rem;
+  color: var(--color-text-secondary);
+  font-size: 1.1rem;
+  font-weight: 600;
+  border-radius: var(--radius-sm);
+  transition: var(--transition-smooth);
+}
+
+.mobile-link-btn:hover {
+  color: var(--color-text-primary);
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.mobile-link-btn.active {
+  color: white;
+  background: var(--gradient-accent);
+}
+
+/* Media Queries for Mobile Responsive */
+@media (max-width: 768px) {
+  .navbar-container {
+    height: 80px;
+    padding: 0 1rem;
+  }
+
+  .navbar-logo img {
+    height: 72px;
+    width: 72px;
+    border-width: 2px;
+  }
+
+  .navbar-links {
+    display: none;
+  }
+
+  .theme-toggle-btn {
+    width: 36px;
+    height: 36px;
+    font-size: 1rem;
+  }
+
+  .mobile-menu-icon {
+    display: flex;
+  }
+
+  /* Hamburger transform when menu open */
+  .mobile-menu-icon.open span:nth-child(1) {
+    transform: translateY(8px) rotate(45deg);
+  }
+
+  .mobile-menu-icon.open span:nth-child(2) {
+    opacity: 0;
+  }
+
+  .mobile-menu-icon.open span:nth-child(3) {
+    transform: translateY(-8px) rotate(-45deg);
+  }
+}

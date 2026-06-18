@@ -1,0 +1,252 @@
+.about-section {
+  position: relative;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 2.5rem;
+  align-items: start;
+}
+
+/* Profile card on left */
+.about-profile-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 2.5rem 1.5rem;
+  position: sticky;
+  top: 100px;
+}
+
+.about-profile-img-container {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  overflow: hidden;
+  margin-bottom: 1.5rem;
+  border: none;
+  box-shadow: var(--shadow-md);
+}
+
+.about-profile-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: var(--transition-smooth);
+}
+
+.about-profile-card:hover .about-profile-img {
+  transform: scale(1.08);
+}
+
+.about-profile-info h3 {
+  font-size: 1.6rem;
+  margin-bottom: 0.25rem;
+}
+
+.profile-subtitle {
+  color: var(--color-text-secondary);
+  font-weight: 500;
+  font-size: 0.95rem;
+  margin-bottom: 0.25rem;
+}
+
+.profile-uni {
+  color: var(--color-text-secondary);
+  font-size: 0.9rem;
+  margin-bottom: 1.5rem;
+}
+
+.about-socials {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.social-icon-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--color-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  color: var(--color-text-secondary);
+  transition: var(--transition-smooth);
+}
+
+.social-icon-btn .fa-linkedin {
+  color: #0A66C2;
+}
+
+.social-icon-btn .fa-telegram {
+  color: #0088cc;
+}
+
+.social-icon-btn .fa-instagram {
+  color: #E1306C;
+}
+
+.social-icon-btn:hover {
+  color: white;
+  background: var(--gradient-accent);
+  transform: translateY(-3px);
+  box-shadow: 0 4px 12px rgba(99, 102, 241, 0.3);
+}
+
+/* Details on right */
+.about-details {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.about-details>div {
+  padding: 2rem;
+}
+
+.about-details h3 {
+  font-size: 1.4rem;
+  margin-bottom: 1.25rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.about-bio p {
+  color: var(--color-text-secondary);
+  margin-bottom: 1rem;
+  font-size: 1.05rem;
+}
+
+.about-bio p:last-child {
+  margin-bottom: 0;
+}
+
+/* Hobbies grid */
+.hobbies-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.25rem;
+}
+
+.hobby-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 1rem;
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  transition: var(--transition-smooth);
+}
+
+.hobby-item:hover {
+  background: rgba(255, 255, 255, 0.05);
+  border-color: var(--color-border-hover);
+  transform: translateY(-2px);
+}
+
+.hobby-item i {
+  color: var(--color-primary);
+  font-size: 1.1rem;
+}
+
+.hobby-item span {
+  font-size: 0.95rem;
+  color: var(--color-text-secondary);
+}
+
+/* Goals Grid layout */
+.goals-grid-layout {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.25rem;
+}
+
+.goal-card {
+  padding: 1.25rem;
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  transition: var(--transition-smooth);
+}
+
+.goal-card:hover {
+  background: rgba(255, 255, 255, 0.05);
+  border-color: var(--color-primary);
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-sm);
+}
+
+.goal-card-header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.5rem;
+}
+
+.goal-card-header i {
+  color: var(--color-secondary);
+  font-size: 1.2rem;
+}
+
+.goal-card-header h4 {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--color-text-primary);
+}
+
+.goal-card p {
+  font-size: 0.85rem;
+  color: var(--color-text-secondary);
+  line-height: 1.4;
+}
+
+/* Back button */
+.back-btn-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 3.5rem;
+}
+
+.back-to-home {
+  font-weight: 600;
+  color: var(--color-text-secondary);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: var(--transition-smooth);
+}
+
+.back-to-home:hover {
+  color: var(--color-primary);
+  transform: translateX(-5px);
+}
+
+/* Responsive adjustment */
+@media (max-width: 992px) {
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-profile-card {
+    position: static;
+    width: 100%;
+  }
+}
+
+@media (max-width: 576px) {
+  .about-details>div {
+    padding: 1.5rem;
+  }
+
+  .hobbies-grid,
+  .goals-grid-layout {
+    grid-template-columns: 1fr;
+  }
+}

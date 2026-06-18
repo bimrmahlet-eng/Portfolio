@@ -1,0 +1,286 @@
+  .skill {
+            min-height: 100vh;
+            padding: 40px 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .skill-container {
+            max-width: 1200px;
+            width: 100%;
+            height: 200vh;
+            background: linear-gradient(145deg, black, #4e80f6, #fdfeff, #a853b3, rgb(58, 57, 57));
+            backdrop-filter: blur(20px);
+            border-radius: 30px;
+            box-shadow: 20px 20px 50px rgba(0,0,0,0.15);
+            padding: 50px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .skill-container::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+
+        }
+
+        .skill h1 {
+            text-align: center;
+            font-size: 3rem;
+            font-family: 'Arial', sans-serif;
+            margin-bottom: 50px;
+            background: linear-gradient(145deg, #ffffff, #eb19a2);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+            position: relative;
+        }
+
+        .skill h1::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 3px;
+            background: linear-gradient(90deg, #ee7752, #e73c7e);
+            border-radius: 2px;
+        }
+
+        .skills-intro {
+            text-align: center;
+            margin-bottom: 40px;
+            font-size: 1.2rem;
+            font-family: italic;
+            color: #000000;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+            line-height: 1.8;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 50px;
+        }
+
+        .skill-category {
+
+            background: linear-gradient(90deg, rgb(231, 180, 223), rgb(162, 198, 228));
+            border-radius: 15px;
+            padding: 25px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transition: all 0.4s ease;
+        }
+
+        .skill-category:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+        }
+        .skill-category p{
+            font-family: italic;
+            font-weight: bold;
+            text-align: center;
+        }
+
+        .category-title {
+            display: flex;
+            font-family: italic;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 20px;
+            color: #000000;
+            font-size: 1.4rem;
+        }
+
+        .category-title i {
+            color: #f777f0;
+            background: rgb(255, 255, 255);
+            padding: 10px;
+            border-radius: 50%;
+        }
+
+ 
+ .skills-container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 30px;
+            background: none;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        .skill-bar {
+            display: flex;
+            margin-bottom: 25px;
+            background-color:none;
+            border-radius: 15px;
+            height: 40px;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 10px 5px 5px 5px rgba(0,0,0,0.08);
+            transition: all 0.5s ease;
+        }
+
+        .skill-bar:hover {
+            transform: translateX(5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.12);
+        }
+
+        .skill-name {
+            position: absolute;
+            z-index: 2;
+            line-height: 40px;
+            padding-left: 15px;
+            color: #000000;
+            font-weight: 600;
+            font-size: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .skill-name i {
+            color: #000000;
+            font-size: 1.2rem;
+        }
+
+        .skill-percentage {
+            position: absolute;
+            right: 15px;
+            z-index: 10;
+            color: #000000;
+            font-weight: 700;
+            line-height: 40px;
+            font-size: 0.95rem;
+        }
+
+        .bar-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #aad9f2, #1a1d1e);
+            border-radius: 15px;
+            transition: width 1.5s ease-out;
+            width: 0%;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .bar-fill::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.4), transparent);
+            animation: shine 2s infinite;
+        }
+
+        @keyframes shine {
+            0% { left: -100%; }
+            100% { left: 100%; }
+        }
+
+
+        @keyframes fill-90 { to { width: 90%; } }
+        @keyframes fill-65 { to { width: 65%; } }
+        @keyframes fill-70 { to { width: 70%; } }
+        @keyframes fill-80 { to { width: 80%; } }
+
+        .bar-fill.skill-90 { animation: fill-90 3s ease-out forwards; }
+        .bar-fill.skill-65 { animation: fill-65 3s ease-out forwards; }
+        .bar-fill.skill-70 { animation: fill-70 3s ease-out forwards; }
+        .bar-fill.skill-80 { animation: fill-80 3s ease-out forwards; }
+
+        
+        .additional-skills {
+            margin-top: 50px;
+            text-align: center;
+        }
+
+        .additional-skills h3 {
+            font-size: 1.8rem;
+            margin-bottom: 30px;
+            color: #000000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+            background-color:none ;
+            border:solid #000000;
+            padding: 10px;
+            border-radius: 20px;
+        }
+
+        .skills-tags {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            max-width: 900px;
+            height: 60px;
+            margin: 0 auto;
+        }
+
+        .skill-tag {
+            background: linear-gradient(145deg, #23a6d5, #373837);
+            color: rgb(255, 255, 255);
+            padding: 12px 20px;
+            border-radius: 50px;
+            font-weight: 600;
+            box-shadow: 3px 3px 35px rgb(117, 179, 240);
+            transition: all 0.9s ease;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .skill-tag:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(35, 166, 213, 0.5);
+            background: linear-gradient(145deg, #e474da, #434241);
+        }
+
+
+        .back {
+            margin-top: 40px;
+            text-align: center;
+        }
+
+        .back a {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: linear-gradient(145deg, #23a6d5, #891d48);
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            padding: 15px 30px;
+            border-radius: 50px;
+            transition: all 0.4s ease;
+            box-shadow: 0 5px 20px rgba(35, 166, 213, 0.3);
+            font-family: 'Arial', sans-serif;
+        }
+
+        .back a:hover {
+            background: linear-gradient(145deg, #e73c7e, #23a6d5);
+            transform: translateY(-5px);
+            box-shadow: 0 8px 30px rgba(231, 60, 126, 0.4);
+        }
+
+        .back a i {
+            transition: transform 0.6s ease;
+        }
+
+        .back a:hover i {
+            transform: translateX(-5px);
+        }
+
